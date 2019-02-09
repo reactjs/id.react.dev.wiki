@@ -32,6 +32,8 @@ List of common terms in react docs.
 | pass | oper |
 | user | pengguna |
 | plugin | plugin |
+| input | masukan |
+| output | keluaran |
 | hook | hook |
 | library | library |
 | framework | framework |
