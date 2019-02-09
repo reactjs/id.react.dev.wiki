@@ -1,3 +1,43 @@
-Coming soon, in the mean time please check this issue
+#### Style Guide References:
 
-https://github.com/reactjs/id.reactjs.org/issues/2
+PUEBI
+https://puebi.readthedocs.io/en/latest/
+KBBI
+https://kbbi.kemdikbud.go.id
+
+#### Common Terms
+List of common terms in react docs.
+
+| English | Indonesian |
+| ------ | ------ |
+| render | render |
+| arrow function | arrow function |
+| template literals | template literals |
+| component | komponen |
+| controlled component | controlled component |
+| uncontrolled component | uncontrolled component |
+| class component | class component |
+| function(al) component | function(al) component |
+| stateful component | stateful component |
+| stateless component | stateless component |
+| props | props |
+| state | state |
+| camelcase | camelcase |
+| lowercase | lowercase |
+| callback | callback |
+| event handler | event handler |
+| method | method |
+| pass | oper |
+| user | pengguna |
+| plugin | plugin |
+| hook | hook |
+| library | library |
+| framework | framework |
+| file | file |
+| real-time | real-time |
+| debug | debug |
+| mobile (phone) | telepon seluler |
+| User Interface (UI) | antarmuka pengguna |
+| template | templat |
+
+If you encounter a term that is not yet in the list, please suggest it here. If you also come up with the translation that would be awesome.
