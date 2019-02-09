@@ -1,8 +1,10 @@
-#### Style Guide References:
+#### Style Guide References
+While translating the docs, please refer to the following documents as style guide references:
 
-PUEBI
+- Pedoman Umum Ejaan Bahasa Indonesia (PUEBI)
 https://puebi.readthedocs.io/en/latest/
-KBBI
+
+- Kamus Besar Bahasa Indonesia (KBBI)
 https://kbbi.kemdikbud.go.id
 
 #### Common Terms
