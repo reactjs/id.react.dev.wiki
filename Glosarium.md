@@ -45,4 +45,4 @@ List of common terms in react docs.
 | Don't Repeat Yourself (DRY) | *Don't Repeat Yourself* |
 | Separation of Concerns (SOC) | *Separation of Concerns* |
 
-If you encounter a term that is not yet in the list, please suggest it here. If you also come up with the translation that would be awesome.
+If you encounter a term that is not yet in the list, please suggest it [here](https://github.com/reactjs/id.reactjs.org/issues/2#issuecomment-461676901). If you also come up with the translation that would be awesome.
