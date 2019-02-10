@@ -30,6 +30,8 @@ List of common terms in react docs.
 | pass | oper |
 | user | pengguna |
 | plugin | *plugin* |
+| object | objek |
+| array | senarai |
 | input | masukan |
 | output | keluaran |
 | hook | *hook* |
