@@ -1,11 +1,9 @@
 #### Style Guide References
 While translating the docs, please refer to the following documents as style guide references:
+- [Universal Translation Style Guide](https://github.com/reactjs/reactjs.org-translation/blob/master/style-guide.md)
+- [Pedoman Umum Ejaan Bahasa Indonesia (PUEBI)](https://puebi.readthedocs.io/en/latest/)
 
-- Pedoman Umum Ejaan Bahasa Indonesia (PUEBI)
-https://puebi.readthedocs.io/en/latest/
-
-- Kamus Besar Bahasa Indonesia (KBBI)
-https://kbbi.kemdikbud.go.id
+- [Kamus Besar Bahasa Indonesia (KBBI)](https://kbbi.kemdikbud.go.id)
 
 #### Common Terms
 List of common terms in react docs.
