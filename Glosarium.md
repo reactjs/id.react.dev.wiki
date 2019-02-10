@@ -41,6 +41,7 @@ List of common terms in react docs.
 | mobile (phone) | telepon seluler |
 | User Interface (UI) | antarmuka pengguna |
 | template | templat |
+| markup | *markup* |
 | Don't Repeat Yourself (DRY) | *Don't Repeat Yourself* |
 | Separation of Concerns (SOC) | *Separation of Concerns* |
 
