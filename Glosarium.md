@@ -1,6 +1,6 @@
 #### Style Guide References
 While translating the docs, please refer to the following documents as style guide references:
-- [Universal Translation Style Guide](https://github.com/reactjs/reactjs.org-translation/blob/master/style-guide.md)
+- [Universal Translation Style Guide](https://github.com/reactjs/id.reactjs.org/wiki/Universal-Style-Guide)
 - [Pedoman Umum Ejaan Bahasa Indonesia (PUEBI)](https://puebi.readthedocs.io/en/latest/)
 
 - [Kamus Besar Bahasa Indonesia (KBBI)](https://kbbi.kemdikbud.go.id)
