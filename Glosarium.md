@@ -27,6 +27,12 @@ List of common terms in react docs.
 | callback | *callback* |
 | event handler | *event handler* |
 | method | *method* |
+| key | *key* |
+| Fragment | *Fragment* |
+| package | *package* |
+| class | kelas |
+| public | publik |
+| private | privat |
 | pass | oper |
 | user | pengguna |
 | plugin | *plugin* |
