@@ -136,6 +136,7 @@ List of common terms in react docs.
 | ------ | ------ |
 | uncontrolled component | *uncontrolled component* |
 | user | pengguna |
+| User Experience (UX) | pengalaman pengguna |
 | User Interface (UI) | antarmuka pengguna |
 
 If you encounter a term that is not yet in the list, please suggest it [here](https://github.com/reactjs/id.reactjs.org/issues/2#issuecomment-461676901). If you also come up with the translation that would be awesome.
