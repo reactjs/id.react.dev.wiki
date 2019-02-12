@@ -88,6 +88,7 @@ List of common terms in react docs.
 | markup | *markup* |
 | method | *method* |
 | mobile (phone) | telepon seluler |
+| mount | pasang |
 | (im)mutable(ity) | *(im)mutable(ity)* |
 | mutate | *mutate* |
 
@@ -138,6 +139,7 @@ List of common terms in react docs.
 
 | English | Indonesian |
 | ------ | ------ |
+| unmount | lepas |
 | uncontrolled component | *uncontrolled component* |
 | user | pengguna |
 | User Experience (UX) | pengalaman pengguna |
