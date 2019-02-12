@@ -87,6 +87,7 @@ List of common terms in react docs.
 | ------ | ------ |
 | object | objek |
 | output | keluaran |
+| overview | ikhtisar |
 
 ##### P
 
