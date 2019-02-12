@@ -20,7 +20,7 @@ List of common terms in react docs.
 | function(al) component | *function(al) component* |
 | stateful component | *stateful component* |
 | stateless component | *stateless component* |
-| props | *props* |
+| prop(s) | *props* |
 | state | *state* |
 | camelcase | *camelcase* |
 | lowercase | *lowercase* |
