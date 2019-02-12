@@ -15,6 +15,12 @@ List of common terms in react docs.
 | array | senarai |
 | arrow function | *arrow function* |
 
+##### B
+
+| English | Indonesian |
+| --- | --- |
+| bind | *bind* |
+
 ##### C
 
 | English | Indonesian |
@@ -72,6 +78,7 @@ List of common terms in react docs.
 | ------ | ------ |
 | library | *library* |
 | lowercase | *lowercase* |
+| listener | *listener* |
 
 ##### M
 
