@@ -58,6 +58,7 @@ List of common terms in react docs.
 
 | English | Indonesian |
 | ------ | ------ |
+| Higher-order component | *Higher-order component* |
 | hook | *hook* |
 
 ##### I
