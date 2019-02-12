@@ -8,49 +8,126 @@ While translating the docs, please refer to the following documents as style gui
 #### Common Terms
 List of common terms in react docs.
 
+##### A
+
 | English | Indonesian |
 | ------ | ------ |
-| render | *render* |
+| array | senarai |
 | arrow function | *arrow function* |
-| template literals | *template literals* |
+
+##### C
+
+| English | Indonesian |
+| ------ | ------ |
+| callback | *callback* |
+| camelcase | *camelcase* |
+| class | kelas |
+| class component | *class component* |
 | component | komponen |
 | controlled component | *controlled component* |
-| uncontrolled component | *uncontrolled component* |
-| class component | *class component* |
-| function(al) component | *function(al) component* |
-| stateful component | *stateful component* |
-| stateless component | *stateless component* |
-| prop(s) | *props* |
-| state | *state* |
-| camelcase | *camelcase* |
-| lowercase | *lowercase* |
-| callback | *callback* |
-| event handler | *event handler* |
-| method | *method* |
-| key | *key* |
-| Fragment | *Fragment* |
-| package | *package* |
-| class | kelas |
-| public | publik |
-| private | privat |
-| pass | oper |
-| user | pengguna |
-| plugin | *plugin* |
-| object | objek |
-| array | senarai |
-| input | masukan |
-| output | keluaran |
-| hook | *hook* |
-| library | *library* |
-| framework | *framework* |
-| file | *file* |
-| real-time | *real-time* |
+
+##### D
+
+| English | Indonesian |
+| ------ | ------ |
 | debug | *debug* |
-| mobile (phone) | telepon seluler |
-| User Interface (UI) | antarmuka pengguna |
-| template | templat |
-| markup | *markup* |
 | Don't Repeat Yourself (DRY) | *Don't Repeat Yourself* |
+
+##### E
+
+| English | Indonesian |
+| ------ | ------ |
+| event handler | *event handler* |
+
+##### F
+
+| English | Indonesian |
+| ------ | ------ |
+| file | *file* |
+| Fragment | *Fragment* |
+| framework | *framework* |
+| function(al) component | *function(al) component* |
+
+##### H
+
+| English | Indonesian |
+| ------ | ------ |
+| hook | *hook* |
+
+##### I
+
+| English | Indonesian |
+| ------ | ------ |
+| input | masukan |
+
+##### K
+
+| English | Indonesian |
+| ------ | ------ |
+| key | *key* |
+
+##### L
+
+| English | Indonesian |
+| ------ | ------ |
+| library | *library* |
+| lowercase | *lowercase* |
+
+##### M
+
+| English | Indonesian |
+| ------ | ------ |
+| markup | *markup* |
+| method | *method* |
+| mobile (phone) | telepon seluler |
+
+##### O
+
+| English | Indonesian |
+| ------ | ------ |
+| object | objek |
+| output | keluaran |
+
+##### P
+
+| English | Indonesian |
+| ------ | ------ |
+| package | *package* |
+| pass | oper |
+| plugin | *plugin* |
+| private | privat |
+| prop(s) | *props* |
+| public | publik |
+
+##### R
+
+| English | Indonesian |
+| ------ | ------ |
+| real-time | *real-time* |
+| render | *render* |
+
+##### S
+
+| English | Indonesian |
+| ------ | ------ |
+| state | *state* |
+| stateless component | *stateless component* |
+| stateful component | *stateful component* |
 | Separation of Concerns (SOC) | *Separation of Concerns* |
+
+##### T
+
+| English | Indonesian |
+| ------ | ------ |
+| template | templat |
+| template literals | *template literals* |
+
+##### U
+
+| English | Indonesian |
+| ------ | ------ |
+| uncontrolled component | *uncontrolled component* |
+| user | pengguna |
+| User Interface (UI) | antarmuka pengguna |
 
 If you encounter a term that is not yet in the list, please suggest it [here](https://github.com/reactjs/id.reactjs.org/issues/2#issuecomment-461676901). If you also come up with the translation that would be awesome.
