@@ -87,12 +87,15 @@ List of common terms in react docs.
 | markup | *markup* |
 | method | *method* |
 | mobile (phone) | telepon seluler |
+| (im)mutable(ity) | *(im)mutable(ity)* |
+| mutate | *mutate* |
 
 ##### O
 
 | English | Indonesian |
 | ------ | ------ |
 | object | objek |
+| object tree | pohon objek |
 | output | keluaran |
 | overview | ikhtisar |
 
