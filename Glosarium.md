@@ -123,6 +123,7 @@ List of common terms in react docs.
 
 | English | Indonesian |
 | ------ | ------ |
+| snapshot | *snapshot* |
 | state | *state* |
 | stateless component | *stateless component* |
 | stateful component | *stateful component* |
