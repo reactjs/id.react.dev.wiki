@@ -143,6 +143,7 @@ List of common terms in react docs.
 | ------ | ------ |
 | unmount | lepas |
 | uncontrolled component | *uncontrolled component* |
+| update | pembaruan |
 | user | pengguna |
 | User Experience (UX) | pengalaman pengguna |
 | User Interface (UI) | antarmuka pengguna |
