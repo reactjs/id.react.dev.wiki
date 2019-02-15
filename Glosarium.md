@@ -106,6 +106,7 @@ List of common terms in react docs.
 | English | Indonesian |
 | ------ | ------ |
 | package | *package* |
+| page | laman |
 | pass | oper |
 | plugin | *plugin* |
 | private | privat |
