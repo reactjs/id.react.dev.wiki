@@ -44,6 +44,7 @@ List of common terms in react docs.
 | English | Indonesian |
 | ------ | ------ |
 | event handler | *event handler* |
+| export | ekspor |
 
 ##### F
 
@@ -66,6 +67,7 @@ List of common terms in react docs.
 | English | Indonesian |
 | ------ | ------ |
 | input | masukan |
+| import | impor |
 
 ##### K
 
