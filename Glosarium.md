@@ -132,6 +132,7 @@ List of common terms in react docs.
 | stateless component | *stateless component* |
 | stateful component | *stateful component* |
 | Separation of Concerns (SOC) | *Separation of Concerns* |
+| Single Page Application | Aplikasi *Single-Page* |
 
 ##### T
 
