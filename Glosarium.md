@@ -126,13 +126,14 @@ List of common terms in react docs.
 
 | English | Indonesian |
 | ------ | ------ |
+| Separation of Concerns (SOC) | *Separation of Concerns* |
+| Single Page Application | Aplikasi *Single-Page* |
 | snapshot | *snapshot* |
 | snapshot testing | *snapshot testing* |
 | state | *state* |
 | stateless component | *stateless component* |
 | stateful component | *stateful component* |
-| Separation of Concerns (SOC) | *Separation of Concerns* |
-| Single Page Application | Aplikasi *Single-Page* |
+| syntax | sintaksis |
 
 ##### T
 
