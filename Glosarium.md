@@ -111,6 +111,7 @@ List of common terms in react docs.
 | page | laman |
 | pass | oper |
 | plugin | *plugin* |
+| polyfill | *polyfill* |
 | private | privat |
 | prop(s) | *props* |
 | public | publik |
