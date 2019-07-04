@@ -82,6 +82,7 @@ List of common terms in react docs.
 | English | Indonesian |
 | ------ | ------ |
 | library | *library* |
+| lifecycle | *lifecycle* |
 | lowercase | *lowercase* |
 | listener | *listener* |
 
