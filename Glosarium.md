@@ -29,6 +29,7 @@ List of common terms in react docs.
 | camelcase | *camelcase* |
 | class | kelas |
 | class component | *class component* |
+| code-splitting | *code-splitting* |
 | component | komponen |
 | controlled component | *controlled component* |
 
