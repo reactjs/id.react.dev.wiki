@@ -125,6 +125,7 @@ List of common terms in react docs.
 | ------ | ------ |
 | real-time | *real-time* |
 | render | *render* |
+| render props | *render props* |
 
 ##### S
 
