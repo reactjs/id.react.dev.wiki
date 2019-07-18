@@ -1,161 +1,165 @@
-#### Style Guide References
+<!-- markdownlint-disable MD041 -->
+
+## Style Guide References
+
 While translating the docs, please refer to the following documents as style guide references:
-- [Universal Translation Style Guide](https://github.com/reactjs/id.reactjs.org/wiki/Universal-Style-Guide)
-- [Pedoman Umum Ejaan Bahasa Indonesia (PUEBI)](https://puebi.readthedocs.io/en/latest/)
 
 - [Kamus Besar Bahasa Indonesia (KBBI)](https://kbbi.kemdikbud.go.id)
+- [Pedoman Umum Ejaan Bahasa Indonesia (PUEBI)](https://puebi.readthedocs.io/en/latest)
+- [Universal Translation Style Guide](https://github.com/reactjs/id.reactjs.org/wiki/Universal-Style-Guide)
 
-#### Common Terms
-List of common terms in react docs.
+## Common Terms
 
-##### A
+List of common terms in React docs:
 
-| English | Indonesian |
-| ------ | ------ |
-| array | senarai |
+### A
+
+| English        | Indonesian       |
+| -------------- | ---------------- |
+| array          | senarai          |
 | arrow function | *arrow function* |
 
-##### B
+### B
 
 | English | Indonesian |
-| --- | --- |
-| bind | *bind* |
+| ------- | ---------- |
+| bind    | *bind*     |
 
-##### C
+### C
 
-| English | Indonesian |
-| ------ | ------ |
-| callback | *callback* |
-| camelcase | *camelcase* |
-| class | kelas |
-| class component | *class component* |
-| code-splitting | *code-splitting* |
-| component | komponen |
+| English              | Indonesian             |
+| -------------------- | ---------------------- |
+| callback             | *callback*             |
+| camelcase            | *camelcase*            |
+| class                | kelas                  |
+| class component      | *class component*      |
+| code-splitting       | *code-splitting*       |
+| component            | komponen               |
 | controlled component | *controlled component* |
 
-##### D
+### D
 
-| English | Indonesian |
-| ------ | ------ |
-| debug | *debug* |
+| English                     | Indonesian              |
+| --------------------------- | ----------------------- |
+| debug                       | *debug*                 |
 | Don't Repeat Yourself (DRY) | *Don't Repeat Yourself* |
 
-##### E
+### E
 
-| English | Indonesian |
-| ------ | ------ |
-| encapsulate | enkapsulasi |
+| English       | Indonesian      |
+| ------------- | --------------- |
+| encapsulate   | enkapsulasi     |
 | event handler | *event handler* |
-| export | eksport/ekspor |
+| export        | eksport/ekspor  |
 
-##### F
+### F
 
-| English | Indonesian |
-| ------ | ------ |
-| file | *file* |
-| Fragment | *Fragment* |
-| framework | *framework* |
+| English                | Indonesian               |
+| ---------------------- | ------------------------ |
+| file                   | *file*                   |
+| Fragment               | *Fragment*               |
+| framework              | *framework*              |
 | function(al) component | *function(al) component* |
 
-##### H
+### H
 
-| English | Indonesian |
-| ------ | ------ |
+| English                | Indonesian               |
+| ---------------------- | ------------------------ |
 | Higher-order component | *Higher-order component* |
-| hook | *hook* |
+| hook                   | *hook*                   |
 
-##### I
-
-| English | Indonesian |
-| ------ | ------ |
-| input | masukan |
-| import | import |
-
-##### K
+### I
 
 | English | Indonesian |
-| ------ | ------ |
-| key | *key* |
+| ------- | ---------- |
+| input   | masukan    |
+| import  | import     |
 
-##### L
+### K
 
 | English | Indonesian |
-| ------ | ------ |
-| library | *library* |
+| ------- | ---------- |
+| key     | *key*      |
+
+### L
+
+| English   | Indonesian  |
+| --------- | ----------- |
+| library   | *library*   |
 | lifecycle | *lifecycle* |
 | lowercase | *lowercase* |
-| listener | *listener* |
+| listener  | *listener*  |
 
-##### M
+### M
 
-| English | Indonesian |
-| ------ | ------ |
-| markup | *markup* |
-| method | *method* |
-| mobile (phone) | telepon seluler |
-| mount | pasang |
+| English          | Indonesian         |
+| ---------------- | ------------------ |
+| markup           | *markup*           |
+| method           | *method*           |
+| mobile (phone)   | telepon seluler    |
+| mount            | pasang             |
 | (im)mutable(ity) | *(im)mutable(ity)* |
-| mutate | *mutate* |
+| mutate           | *mutate*           |
 
-##### O
+### O
 
-| English | Indonesian |
-| ------ | ------ |
-| object | objek |
+| English     | Indonesian  |
+| ----------- | ----------- |
+| object      | objek       |
 | object tree | pohon objek |
-| output | keluaran |
-| overview | ikhtisar |
+| output      | keluaran    |
+| overview    | ikhtisar    |
 
-##### P
+### P
 
-| English | Indonesian |
-| ------ | ------ |
-| package | *package* |
-| page | laman |
-| pass | oper |
-| plugin | *plugin* |
+| English  | Indonesian |
+| -------- | ---------- |
+| package  | *package*  |
+| page     | laman      |
+| pass     | oper       |
+| plugin   | *plugin*   |
 | polyfill | *polyfill* |
-| private | privat |
-| prop(s) | *props* |
-| public | publik |
+| private  | privat     |
+| prop(s)  | *props*    |
+| public   | publik     |
 
-##### R
+### R
 
-| English | Indonesian |
-| ------ | ------ |
-| real-time | *real-time* |
-| render | *render* |
+| English      | Indonesian     |
+| ------------ | -------------- |
+| real-time    | *real-time*    |
+| render       | *render*       |
 | render props | *render props* |
 
-##### S
+### S
 
-| English | Indonesian |
-| ------ | ------ |
+| English                      | Indonesian               |
+| ---------------------------- | ------------------------ |
 | Separation of Concerns (SOC) | *Separation of Concerns* |
-| Single Page Application | Aplikasi *Single-Page* |
-| snapshot | *snapshot* |
-| snapshot testing | *snapshot testing* |
-| state | *state* |
-| stateless component | *stateless component* |
-| stateful component | *stateful component* |
-| syntax | sintaksis |
+| Single Page Application      | Aplikasi *Single-Page*   |
+| snapshot                     | *snapshot*               |
+| snapshot testing             | *snapshot testing*       |
+| state                        | *state*                  |
+| stateless component          | *stateless component*    |
+| stateful component           | *stateful component*     |
+| syntax                       | sintaksis                |
 
-##### T
+### T
 
-| English | Indonesian |
-| ------ | ------ |
-| template | templat |
+| English           | Indonesian          |
+| ----------------- | ------------------- |
+| template          | templat             |
 | template literals | *template literals* |
 
-##### U
+### U
 
-| English | Indonesian |
-| ------ | ------ |
-| unmount | lepas |
+| English                | Indonesian               |
+| ---------------------- | ------------------------ |
+| unmount                | lepas                    |
 | uncontrolled component | *uncontrolled component* |
-| update | pembaruan |
-| user | pengguna |
-| User Experience (UX) | pengalaman pengguna |
-| User Interface (UI) | antarmuka pengguna |
+| update                 | pembaruan                |
+| user                   | pengguna                 |
+| User Experience (UX)   | pengalaman pengguna      |
+| User Interface (UI)    | antarmuka pengguna       |
 
 If you encounter a term that is not yet in the list, please suggest it [here](https://github.com/reactjs/id.reactjs.org/issues/2#issuecomment-461676901). If you also come up with the translation that would be awesome.

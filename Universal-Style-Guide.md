@@ -1,3 +1,5 @@
+<!-- markdownlint-disable MD041 -->
+
 This repo describes rules that should be applied to **all** languages.
 
 NOTE TO MAINTAINERS: You may want to translate this guide so that it can be more accessible to your translators.
@@ -35,6 +37,7 @@ This will break the link above.
 You may translate text in strings & comments, but be careful not to translate strings that refer to code!
 
 Example:
+
 ```js
 // Example
 const element = <h1>Hello, world</h1>;
