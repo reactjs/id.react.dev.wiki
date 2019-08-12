@@ -24,6 +24,7 @@ List of common terms in React docs:
 | English | Indonesian |
 | ------- | ---------- |
 | bind    | *bind*     |
+| bundle  | bundel     |
 
 ### C
 
