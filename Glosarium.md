@@ -37,6 +37,7 @@ List of common terms in React docs:
 | code-splitting       | *code-splitting*       |
 | component            | komponen               |
 | controlled component | *controlled component* |
+| cursor               | kursor                 |
 
 ### D
 
@@ -47,11 +48,11 @@ List of common terms in React docs:
 
 ### E
 
-| English       | Indonesian      |
-| ------------- | --------------- |
-| encapsulate   | enkapsulasi     |
-| event handler | *event handler* |
-| export        | eksport/ekspor  |
+| English       | Indonesian        |
+| ------------- | ----------------- |
+| encapsulate   | (meng)enkapsulasi |
+| event handler | *event handler*   |
+| export        | eksport/ekspor    |
 
 ### F
 
@@ -99,6 +100,7 @@ List of common terms in React docs:
 | method           | *method*           |
 | mobile (phone)   | telepon seluler    |
 | mount            | pasang             |
+| mouse            | tetikus            |
 | (im)mutable(ity) | *(im)mutable(ity)* |
 | mutate           | *mutate*           |
 
@@ -126,11 +128,12 @@ List of common terms in React docs:
 
 ### R
 
-| English      | Indonesian     |
-| ------------ | -------------- |
-| real-time    | *real-time*    |
-| render       | *render*       |
-| render props | *render props* |
+| English      | Indonesian                           |
+| ------------ | ------------------------------------ |
+| real-time    | *real-time*                          |
+| refactor     | menuliskan ulang, menuliskan kembali |
+| render       | *render*                             |
+| render props | *render props*                       |
 
 ### S
 
@@ -162,5 +165,11 @@ List of common terms in React docs:
 | user                   | pengguna                 |
 | User Experience (UX)   | pengalaman pengguna      |
 | User Interface (UI)    | antarmuka pengguna       |
+
+### W
+
+| English          | Indonesian               |
+| ---------------- | ------------------------ |
+| web              | *web*, jaringan          |
 
 If you encounter a term that is not yet in the list, please suggest it [here](https://github.com/reactjs/id.reactjs.org/issues/2#issuecomment-461676901). If you also come up with the translation that would be awesome.
