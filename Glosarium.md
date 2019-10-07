@@ -170,8 +170,9 @@ List of common terms in React docs:
 
 ### W
 
-| English          | Indonesian               |
-| ---------------- | ------------------------ |
-| web              | *web*, jaringan          |
+| English          | Indonesian         |
+| ---------------- | ------------------ |
+| warning          | peringatan         |
+| web              | *web*, jaringan    |
 
 If you encounter a term that is not yet in the list, please suggest it [here](https://github.com/reactjs/id.reactjs.org/issues/2#issuecomment-461676901). If you also come up with the translation that would be awesome.
