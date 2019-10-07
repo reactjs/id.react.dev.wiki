@@ -96,15 +96,15 @@ List of common terms in React docs:
 
 ### M
 
-| English          | Indonesian         |
-| ---------------- | ------------------ |
-| markup           | *markup*           |
-| method           | *method*           |
-| mobile (phone)   | telepon seluler    |
-| mount            | pasang             |
-| mouse            | tetikus            |
-| (im)mutable(ity) | *(im)mutable(ity)* |
-| mutate           | *mutate*           |
+| English          | Indonesian                 |
+| ---------------- | -------------------------- |
+| markup           | *markup*                   |
+| method           | *method*                   |
+| mobile (phone)   | telepon seluler, ponsel    |
+| mount            | pasang                     |
+| mouse            | tetikus                    |
+| (im)mutable(ity) | *(im)mutable(ity)*         |
+| mutate           | *mutate*                   |
 
 ### O
 
