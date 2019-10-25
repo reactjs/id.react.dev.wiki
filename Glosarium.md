@@ -152,10 +152,12 @@ List of common terms in React docs:
 
 ### T
 
-| English           | Indonesian          |
-| ----------------- | ------------------- |
-| template          | templat             |
-| template literals | *template literals* |
+| English           | Indonesian              |
+| ----------------- | ----------------------- |
+| template          | templat                 |
+| template literals | *template literals*     |
+| test(ing)         | (meng/peng)uji(an)      |
+| test environment  | *environment* pengujian |
 
 ### U
 
