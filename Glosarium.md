@@ -167,8 +167,8 @@ List of common terms in React docs:
 | uncontrolled component | *uncontrolled component* |
 | update                 | pembaruan                |
 | user                   | pengguna                 |
-| User Experience (UX)   | pengalaman pengguna      |
-| User Interface (UI)    | antarmuka pengguna       |
+| User Experience (UX)   | pengalaman pengguna (UX) |
+| User Interface (UI)    | antarmuka pengguna (UI)  |
 
 ### W
 
