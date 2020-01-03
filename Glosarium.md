@@ -20,6 +20,7 @@ List of common terms in React docs:
 | -------------- | ---------------- |
 | array          | senarai          |
 | arrow function | *arrow function* |
+| assert(ion)    | (per)banding(an) |
 
 ### B
 
