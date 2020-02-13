@@ -27,6 +27,7 @@ List of common terms in React docs:
 | English | Indonesian |
 | ------- | ---------- |
 | bind    | *bind*     |
+| build   | *build*    |
 | bundle  | bundel     |
 
 ### C
@@ -170,6 +171,12 @@ List of common terms in React docs:
 | user                   | pengguna                 |
 | User Experience (UX)   | pengalaman pengguna (UX) |
 | User Interface (UI)    | antarmuka pengguna (UI)  |
+
+### V
+
+| English | Indonesian |
+| ------- | ---------- |
+| version | versi      |
 
 ### W
 
