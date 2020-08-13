@@ -89,12 +89,12 @@ List of common terms in React docs:
 
 ### L
 
-| English   | Indonesian  |
-| --------- | ----------- |
-| library   | *library*   |
-| lifecycle | *lifecycle* |
-| lowercase | *lowercase* |
-| listener  | *listener*  |
+| English   | Indonesian           |
+| --------- | -------------------- |
+| library   | *library*, pustaka   |
+| lifecycle | *lifecycle*          |
+| lowercase | *lowercase*          |
+| listener  | *listener*           |
 
 ### M
 
