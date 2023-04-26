@@ -90,3 +90,23 @@ Los elementos de React son [inmutables](https://es.wikipedia.org/wiki/Objeto_inm
 ```
 
 For links that have no equivalent (Stack Overflow, YouTube videos, etc.), just use the English link.
+
+## Indonesian-Specific Style Guide
+
+The following contains style guide specific for the Indonesian translation.
+
+### Loanwords in Heading
+
+If a heading contains loanwords, don't italicise the loanword.
+
+✅ DO:
+
+```md
+## Linting {/*linting*/}
+```
+
+❌ DON'T:
+
+```md
+## *Linting* {/*linting*/}
+```
