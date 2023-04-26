@@ -5,3 +5,8 @@ Selamat datang di wiki proyek terjemahan bahasa Indonesia React, di [id.react.de
 ## Kami Butuh Bantuanmu!
 
 Progress terjemahan untuk id.react.dev dilacak di sini: <https://github.com/reactjs/id.react.dev/issues/330>
+
+## Halaman Penting
+
+- [Panduan Penerjemahan](https://github.com/reactjs/id.react.dev/blob/main/TRANSLATION.md)
+- [Glosarium](Glosarium)
