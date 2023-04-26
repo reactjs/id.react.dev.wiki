@@ -79,6 +79,7 @@ List of common terms in React docs:
 | English | Indonesian |
 | ------- | ---------- |
 | input   | masukan    |
+| install | instal     |
 | import  | import     |
 
 ### K
@@ -165,6 +166,7 @@ List of common terms in React docs:
 
 | English                | Indonesian               |
 | ---------------------- | ------------------------ |
+| uninstall              | hapus instalasi          |
 | unmount                | lepas                    |
 | uncontrolled component | *uncontrolled component* |
 | update                 | pembaruan                |
