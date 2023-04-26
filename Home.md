@@ -1,7 +1,7 @@
 <!-- markdownlint-disable MD026 MD041 -->
 
-Welcome to the id.reactjs.org wiki!
+Selamat datang di wiki proyek terjemahan bahasa Indonesia React, di [id.react.dev](https://id.react.dev/)!
 
-## We Need Your Help!
+## Kami Butuh Bantuanmu!
 
-Translation progress is tracked here: <https://github.com/reactjs/id.reactjs.org/issues/1>
+Progress terjemahan untuk id.react.dev dilacak di sini: <https://github.com/reactjs/id.react.dev/issues/330>
