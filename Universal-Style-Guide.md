@@ -4,7 +4,7 @@
 
 Berikut adalah panduan penulisan yang berlaku bagi seluruh situs terjemahan react.dev.
 
-Silakan merujuk ke halaman [Glosarium](https://github.com/reactjs/id.react.dev/wiki/Glosarium) pada wiki id.react.dev. Halaman wiki tersebut berisi daftar glosarium beserta terjemahannya.
+Silakan merujuk ke halaman [Glosarium](Glosarium) pada wiki ini. Halaman wiki tersebut berisi daftar glosarium beserta terjemahannya.
 
 Referensi panduan penulisan Bahasa Indonesia lainnya yang dapat digunakan adalah:
 
