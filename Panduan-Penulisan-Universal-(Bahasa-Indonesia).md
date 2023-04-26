@@ -10,7 +10,7 @@ Referensi panduan penulisan Bahasa Indonesia lainnya yang dapat digunakan adalah
 * [Kamus Besar Bahasa Indonesia (KBBI)](https://kbbi.kemdikbud.go.id/)
 * [RSNI3 8527:2018 - Glosarium Istilah Teknologi Informasi](https://github.com/jk8s/sig-docs-id/raw/master/resources/RSNI-glossarium.pdf)
 
-## *Heading ID*
+## Heading ID
 
 Setiap *heading* pada halaman reactjs.org memiliki ID seperti berikut:
 
@@ -93,3 +93,19 @@ Ini membantu menghindari serangan [XSS (*cross-site-scripting*)](https://id.wiki
 ```
 
 Untuk tautan yang tidak memiliki versi ekuivalen di bahasa Indonesia (Stack Overflow, video YouTube, dll.), cukup gunakan tautan versi bahasa Inggris.
+
+## Kata Serapan di Dalam Heading
+
+Apabila heading mengandung kata serapan, jangan menggunakan teks miring (italic) untuk menandakan kata serapan tersebut.
+
+✅ LAKUKAN:
+
+```md
+## Linting {/*linting*/}
+```
+
+❌ JANGAN LAKUKAN:
+
+```md
+## *Linting* {/*linting*/}
+```
