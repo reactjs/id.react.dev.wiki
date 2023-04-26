@@ -94,7 +94,11 @@ Ini membantu menghindari serangan [XSS (*cross-site-scripting*)](https://id.wiki
 
 Untuk tautan yang tidak memiliki versi ekuivalen di bahasa Indonesia (Stack Overflow, video YouTube, dll.), cukup gunakan tautan versi bahasa Inggris.
 
-## Kata Serapan di Dalam Heading
+## Panduan Penulisan Spesifik Bahasa Indonesia
+
+Bagian berikut berisi panduan yang berlaku secara spesifik di terjemahan Bahasa Indonesia.
+
+### Kata Serapan di Dalam Heading
 
 Apabila heading mengandung kata serapan, jangan menggunakan teks miring (italic) untuk menandakan kata serapan tersebut.
 
