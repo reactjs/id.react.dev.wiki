@@ -1,5 +1,7 @@
 <!-- markdownlint-disable MD041 -->
 
+# Panduan Penulisan Universal (Bahasa Indonesia)
+
 Berikut adalah panduan penulisan yang berlaku bagi seluruh situs terjemahan react.dev.
 
 Silakan merujuk ke halaman [Glosarium](https://github.com/reactjs/id.react.dev/wiki/Glosarium) pada wiki id.react.dev. Halaman wiki tersebut berisi daftar glosarium beserta terjemahannya.
@@ -95,6 +97,8 @@ Ini membantu menghindari serangan [XSS (*cross-site-scripting*)](https://id.wiki
 Untuk tautan yang tidak memiliki versi ekuivalen di bahasa Indonesia (Stack Overflow, video YouTube, dll.), cukup gunakan tautan versi bahasa Inggris.
 
 ---
+
+# Universal Style Guide (English)
 
 This repo describes rules that should be applied to **all** languages.
 
