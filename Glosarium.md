@@ -56,7 +56,7 @@ List of common terms in React docs:
 | ------------- | ----------------- |
 | encapsulate   | (meng)enkapsulasi |
 | event handler | *event handler*   |
-| export        | eksport/ekspor    |
+| export        | ekspor            |
 
 ### F
 
