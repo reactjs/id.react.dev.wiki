@@ -151,6 +151,7 @@ List of common terms in React docs:
 | refactor     | menuliskan ulang, menuliskan kembali |
 | render       | *render*                             |
 | render props | *render props*                       |
+| root         | akar                                 |
 
 ### S
 
@@ -173,6 +174,7 @@ List of common terms in React docs:
 | template literals | *template literals*                        |
 | test(ing)         | tes, (meng/peng)uji(an)                    |
 | test environment  | *environment* tes, *environment* pengujian |
+| tree              | pohon                                      |
 
 ### U
 
