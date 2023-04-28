@@ -37,18 +37,21 @@ List of common terms in React docs:
 | -------------------- | ---------------------- |
 | callback             | *callback*             |
 | camelcase            | *camelcase*            |
+| children             | *children*, anak       |
 | class                | kelas                  |
 | class component      | *class component*      |
 | code-splitting       | *code-splitting*       |
 | component            | komponen               |
 | controlled component | *controlled component* |
 | cursor               | kursor                 |
+| custom               | *custom*, kustom       |   
 
 ### D
 
 | English                     | Indonesian              |
 | --------------------------- | ----------------------- |
 | debug                       | *debug*                 |
+| default                     | *default*, bawaan       |
 | Don't Repeat Yourself (DRY) | *Don't Repeat Yourself* |
 
 ### E
@@ -58,6 +61,7 @@ List of common terms in React docs:
 | encapsulate   | (meng)enkapsulasi |
 | event handler | *event handler*   |
 | export        | ekspor            |
+| extension     | ekstensi          |
 
 ### F
 
@@ -110,6 +114,12 @@ List of common terms in React docs:
 | (im)mutable(ity) | *(im)mutable(ity)*         |
 | mutate           | *mutate*                   |
 
+### N
+
+| English | Indonesian |
+| --------| ---------- |
+| native  | *native*   |
+
 ### O
 
 | English     | Indonesian  |
@@ -121,16 +131,17 @@ List of common terms in React docs:
 
 ### P
 
-| English  | Indonesian |
-| -------- | ---------- |
-| package  | *package*  |
-| page     | laman      |
-| pass     | oper       |
-| plugin   | *plugin*   |
-| polyfill | *polyfill* |
-| private  | privat     |
-| prop(s)  | *props*    |
-| public   | publik     |
+| English  | Indonesian      |
+| -------- | --------------- |
+| package  | *package*       |
+| parent   | *parent*, induk |
+| page     | laman           |
+| pass     | oper            |
+| plugin   | *plugin*        |
+| polyfill | *polyfill*      |
+| private  | privat          |
+| prop(s)  | *props*         |
+| public   | publik          |
 
 ### R
 
