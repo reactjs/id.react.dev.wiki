@@ -31,6 +31,7 @@ List of common terms in React docs:
 | build   | *build*    |
 | built-in | *built-in*, bawaan |
 | bundle  | bundel     |
+| bundler | *bundler* | 
 
 ### C
 
@@ -43,6 +44,8 @@ List of common terms in React docs:
 | class component      | *class component*      |
 | code-splitting       | *code-splitting*       |
 | component            | komponen               |
+| configuration        | konfigurasi            |
+| configure            | mengkonfigurasi        |
 | controlled component | *controlled component* |
 | cursor               | kursor                 |
 | custom               | *custom*, kustom       |   
@@ -52,7 +55,9 @@ List of common terms in React docs:
 | English                     | Indonesian              |
 | --------------------------- | ----------------------- |
 | debug                       | *debug*                 |
-| default                     | *default*, bawaan       |
+| default                     | *default*, *bawaan*     |
+| destructure (noun)          | destrukturisasi         |
+| destructure (verb)          | mendestrukturisasi      |
 | Don't Repeat Yourself (DRY) | *Don't Repeat Yourself* |
 
 ### E
@@ -98,6 +103,7 @@ List of common terms in React docs:
 
 | English   | Indonesian           |
 | --------- | -------------------- |
+| lever     | tuas                 |
 | library   | *library*, pustaka   |
 | lifecycle | *lifecycle*          |
 | lowercase | *lowercase*          |
@@ -110,8 +116,10 @@ List of common terms in React docs:
 | markup           | *markup*                   |
 | method           | *method*                   |
 | mobile (phone)   | telepon seluler, ponsel    |
+| mockup           | model visual               |
 | mount            | pasang                     |
 | mouse            | tetikus                    |
+| mutable          | *mutable*                  |
 | (im)mutable(ity) | *(im)mutable(ity)*         |
 | mutate           | *mutate*                   |
 
@@ -141,7 +149,9 @@ List of common terms in React docs:
 | plugin   | *plugin*        |
 | polyfill | *polyfill*      |
 | private  | privat          |
-| prop(s)  | *props*         |
+| prop     | *prop*          |
+| props    | *props*         |
+| prototype | prototipe      |
 | public   | publik          |
 
 ### R
@@ -160,11 +170,20 @@ List of common terms in React docs:
 | ---------------------------- | ------------------------ |
 | Separation of Concerns (SOC) | *Separation of Concerns* |
 | Single Page Application      | Aplikasi *Single-Page*   |
+| set (verb)                   | setel, menyetel          |
+| set (noun)                   | setelan                  |
+| settings                     | pengaturan, penyetelan   |
+| setup                        | mempersiapkan            |
+| sketch                       | sketsa                   | 
 | snapshot                     | *snapshot*               |
 | snapshot testing             | *snapshot testing*       |
 | state                        | *state*                  |
 | stateless component          | *stateless component*    |
 | stateful component           | *stateful component*     |
+| strict                       | ketat                    |
+| strict mode                  | *strict mode*            |
+| switch (verb)                | mengganti                |
+| switch (noun)                | sakelar                  |
 | syntax                       | sintaksis                |
 
 ### T
@@ -176,6 +195,7 @@ List of common terms in React docs:
 | test(ing)         | tes, (meng/peng)uji(an)                    |
 | test environment  | *environment* tes, *environment* pengujian |
 | tree              | pohon                                      |
+| toggle            | sakelar                                    |
 
 ### U
 
