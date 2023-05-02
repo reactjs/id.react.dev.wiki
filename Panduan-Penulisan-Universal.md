@@ -6,7 +6,7 @@ Silakan merujuk ke halaman [Glosarium](Glosarium) pada wiki ini. Halaman wiki te
 
 Referensi panduan penulisan Bahasa Indonesia lainnya yang dapat digunakan adalah:
 
-* [Pedoman Umum Ejaan Bahasa Indonesia (PUEBI)](https://puebi.readthedocs.io/en/latest/)
+* [Ejaan Yang Disempurnakan (EYD) edisi ke-5](https://ejaan.kemdikbud.go.id/),  menggantikan [Pedoman Umum Ejaan Bahasa Indonesia (PUEBI)](https://ivanlanin.github.io/puebi/)
 * [Kamus Besar Bahasa Indonesia (KBBI)](https://kbbi.kemdikbud.go.id/)
 * [RSNI3 8527:2018 - Glosarium Istilah Teknologi Informasi](https://github.com/jk8s/sig-docs-id/raw/master/resources/RSNI-glossarium.pdf)
 
@@ -97,6 +97,47 @@ Untuk tautan yang tidak memiliki versi ekuivalen di bahasa Indonesia (Stack Over
 ## Panduan Penulisan Spesifik Bahasa Indonesia
 
 Bagian berikut berisi panduan yang berlaku secara spesifik di terjemahan Bahasa Indonesia.
+
+### Penulisan Kata Serapan
+
+Ada beberapa alternatif menulis kata serapan.
+
+1. Langsung menerjemahkannya ke dalam Bahasa Indonesia
+2. Memperkenalkan kata baru dalam bahasa Indonesia sambil mengutip kata aslinya
+3. Mempertahankan kata dalam bahasa asing tanpa menerjemahkannya
+
+Ketiganya dapat digunakan dalam situasi yang berbeda.
+
+#### 1. Langsung menerjemahkannya ke dalam Bahasa Indonesia
+
+Cara ini dapat digunakan untuk kata-kata yang sudah sangat umum digunakan dalam bahasa Indonesia. Misalnya,
+
+- salin
+- tempel
+- fungsi
+- dll.
+
+#### 2. Memperkenalkan kata baru dalam bahasa Indonesia sambil mengutip kata aslinya
+
+Demikian contoh penggunaannya:
+
+  peramban (*browser*)
+
+Cara ini dapat digunakan untuk memperkenalkan kata baru yang sudah cukup umum digunakan di kalangan tertentu, tetapi ada resiko banyak pembaca yang masih belum mengenalnya. Cara ini cukup digunakan sekali di awal kemunculan di setiap halamannya. Setelah itu, untuk kemunculan-kemunculan berikutnya, kata baru tersebut dapat dituliskan dengan cara pertama di atas.
+
+#### 3. Mempertahankan kata dalam bahasa asing tanpa menerjemahkannya
+
+Cara ini dapat digunakan untuk kata-kata/istilah-istilah yang cenderung sulit diterjemahkan dengan berbagai alasan, antara lain:
+
+1. Istilah tersebut baru diperkenalkan/ditemukan, sehingga belum banyak penggunaannya dalam bahasa Indonesia. Misalnya, *Server-Side Rendering* dan *Static Site Generator*.
+2. Upaya menerjemahkannya ke dalam bahasa Indonesia berpotensi membaurkan maknanya terlalu jauh dari makna asalnya, sehingga mempertahankan istilah aslinya lebih memudahkan pembaca untuk memahaminya. Misalnya, *Server-Side Rendering* dan *Static Site Generator*.
+3. Istilah tersebut digunakan secara harfiah di dalam sintaksis ReactJS atau JavaScript, sehingga hasil terjemahannya berpotensi merancukan sintaksis yang dimaksud. Misalnya, *Strict Mode*.
+
+Beberapa istilah yang masuk dalam kriteria ini antara lain:
+
+- *Server-Side Rendering*
+- *Static Site Generator*
+- *Strict Mode*
 
 ### Kata Serapan di Dalam Heading
 
