@@ -18,6 +18,10 @@ List of common terms in React docs:
 
 | English        | Indonesian       |
 | -------------- | ---------------- |
+| API            | API              |
+| app            | aplikasi         |
+| apply          | menerapkan, mengaplikasikan |
+| application    | penerapan, aplikasi, pengaplikasian |
 | array          | senarai          |
 | arrow function | *arrow function* |
 | assert(ion)    | (per)banding(an) |
@@ -26,9 +30,16 @@ List of common terms in React docs:
 
 | English | Indonesian |
 | ------- | ---------- |
-| bind    | *bind*     |
+| bind (verb)    | mengikat     |
+| bind (noun)    | ikatan     |
+| binding        | pengikatan |
+| one-way binding        | pengikatan searah |
+| two-way binding        | pengikatan dua arah |
 | browser | peramban   |
-| build   | *build*    |
+| build (verb)   | membangun  |
+| build (noun)   | bangunan   |
+| build time | waktu pembangunan |
+| build output | keluaran pembangunan |
 | built-in | *built-in*, bawaan |
 | bundle  | bundel     |
 | bundler | *bundler* | 
@@ -42,6 +53,7 @@ List of common terms in React docs:
 | children             | *children*, anak       |
 | class                | kelas                  |
 | class component      | *class component*      |
+| cloud                | komputasi awan         |
 | code-splitting       | *code-splitting*       |
 | component            | komponen               |
 | configuration        | konfigurasi            |
@@ -55,9 +67,15 @@ List of common terms in React docs:
 | English                     | Indonesian              |
 | --------------------------- | ----------------------- |
 | debug                       | *debug*                 |
+| data fetching               | pengambilan data        |
 | default                     | *default*, *bawaan*     |
 | destructure (noun)          | destrukturisasi         |
 | destructure (verb)          | mendestrukturisasi      |
+| deploy                      | *deploy*                |
+| deployment                  | *deployment*            |
+| develop                     | mengembangkan           |
+| development environment     | lingkungan pengembangan |
+| dynamic application         | aplikasi dinamis        |
 | Don't Repeat Yourself (DRY) | *Don't Repeat Yourself* |
 
 ### E
@@ -65,6 +83,7 @@ List of common terms in React docs:
 | English       | Indonesian        |
 | ------------- | ----------------- |
 | encapsulate   | (meng)enkapsulasi |
+| error         | galat             |
 | event handler | *event handler*   |
 | export        | ekspor            |
 | extension     | ekstensi          |
@@ -76,6 +95,7 @@ List of common terms in React docs:
 | file                   | *file*                   |
 | Fragment               | *Fragment*               |
 | framework              | *framework*              |
+| full-stack             | *full-stack*             |
 | function(al) component | *function(al) component* |
 
 ### H
@@ -89,9 +109,11 @@ List of common terms in React docs:
 
 | English | Indonesian |
 | ------- | ---------- |
+| I       | saya       |
 | input   | masukan    |
 | install | instal     |
-| import  | import     |
+| import  | impor      |
+| integrated development environment | lingkungan pengembangan terpadu |
 
 ### K
 
@@ -114,6 +136,7 @@ List of common terms in React docs:
 | English          | Indonesian                 |
 | ---------------- | -------------------------- |
 | markup           | *markup*                   |
+| me               | saya                       |
 | method           | *method*                   |
 | mobile (phone)   | telepon seluler, ponsel    |
 | mockup           | model visual               |
@@ -221,5 +244,11 @@ List of common terms in React docs:
 | ---------------- | ------------------ |
 | warning          | peringatan         |
 | web              | *web*, jaringan    |
+
+### Y
+
+| English          | Indonesian         |
+| ---------------- | ------------------ |
+| you              | Anda               |
 
 If you encounter a term that is not yet in the list, please suggest it [here](https://github.com/reactjs/id.reactjs.org/issues/2#issuecomment-461676901). If you also come up with the translation that would be awesome.
