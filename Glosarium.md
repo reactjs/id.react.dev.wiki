@@ -36,6 +36,7 @@ List of common terms in React docs:
 | one-way binding        | pengikatan searah |
 | two-way binding        | pengikatan dua arah |
 | browser | peramban   |
+| browser API | API peramban   |
 | build (verb)   | membangun  |
 | build (noun)   | bangunan   |
 | build time | waktu pembangunan |
@@ -60,6 +61,8 @@ List of common terms in React docs:
 | configuration        | konfigurasi            |
 | configure            | mengkonfigurasi        |
 | controlled component | *controlled component* |
+| copy                 | salin                  |
+| copycat              | jiplak, menjiplak      |
 | cursor               | kursor                 |
 | custom               | *custom*, kustom       |   
 
@@ -76,6 +79,7 @@ List of common terms in React docs:
 | deployment                  | *deployment*            |
 | develop                     | mengembangkan           |
 | development environment     | lingkungan pengembangan |
+| duplicate                   | duplikat                |
 | dynamic application         | aplikasi dinamis        |
 | Don't Repeat Yourself (DRY) | *Don't Repeat Yourself* |
 
@@ -84,6 +88,8 @@ List of common terms in React docs:
 | English       | Indonesian        |
 | ------------- | ----------------- |
 | encapsulate   | (meng)enkapsulasi |
+| embed (verb)  | tanam, menanam    |
+| embedded system | sistem tertanam |
 | error         | galat             |
 | event handler | *event handler*   |
 | export        | ekspor            |
@@ -166,6 +172,9 @@ List of common terms in React docs:
 | --------| ---------- |
 | native  | *native*   |
 | nested  | bersarang  |
+| node | simpul |
+| DOM node | simpul DOM | 
+
 
 ### O
 
@@ -184,6 +193,7 @@ List of common terms in React docs:
 | parent   | *parent*, induk |
 | page     | laman           |
 | pass     | oper            |
+| paste    | tempel          |
 | plugin   | *plugin*        |
 | polyfill | *polyfill*      |
 | private  | privat          |
