@@ -4,7 +4,7 @@
 
 While translating the docs, please refer to the following documents as style guide references:
 
-- [Pedoman Umum Ejaan Bahasa Indonesia (PUEBI)](https://puebi.readthedocs.io/en/latest/)
+- [Pedoman Umum Ejaan Bahasa Indonesia (PUEBI)](https://ivanlanin.github.io/puebi/)
 - [Ejaan Yang Disempurnakan (EYD) edisi ke-5](https://ejaan.kemdikbud.go.id/)
 - [Kamus Besar Bahasa Indonesia (KBBI)](https://kbbi.kemdikbud.go.id/)
 - [RSNI3 8527:2018 - Glosarium Istilah Teknologi Informasi](https://github.com/jk8s/sig-docs-id/raw/master/resources/RSNI-glossarium.pdf)
