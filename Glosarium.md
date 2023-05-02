@@ -53,6 +53,7 @@ List of common terms in React docs:
 | children             | *children*, anak       |
 | class                | kelas                  |
 | class component      | *class component*      |
+| client               | klien                  |
 | cloud                | komputasi awan         |
 | code-splitting       | *code-splitting*       |
 | component            | komponen               |
@@ -98,12 +99,20 @@ List of common terms in React docs:
 | full-stack             | *full-stack*             |
 | function(al) component | *function(al) component* |
 
+### F
+
+| English                | Indonesian               |
+| ---------------------- | ------------------------ |
+| generator              | *generator*              |
+| generated build        | bangunan yang di-*generate* |
+
 ### H
 
 | English                | Indonesian               |
 | ---------------------- | ------------------------ |
 | Higher-order component | *Higher-order component* |
 | hook                   | *hook*                   |
+| hosting                | *hosting*                |
 
 ### I
 
@@ -128,6 +137,11 @@ List of common terms in React docs:
 | lever     | tuas                 |
 | library   | *library*, pustaka   |
 | lifecycle | *lifecycle*          |
+| load (verb) | muat, memuat |
+| load (noun) | muatan |
+| loading (verb) | sedang memuat |
+| loading (noun) | pemuatan |
+| loading state | *state* pemuatan |
 | lowercase | *lowercase*          |
 | listener  | *listener*           |
 
@@ -151,6 +165,7 @@ List of common terms in React docs:
 | English | Indonesian |
 | --------| ---------- |
 | native  | *native*   |
+| nested  | bersarang  |
 
 ### O
 
@@ -174,6 +189,7 @@ List of common terms in React docs:
 | private  | privat          |
 | prop     | *prop*          |
 | props    | *props*         |
+| production-grade | bernilai produksi |
 | prototype | prototipe      |
 | public   | publik          |
 
@@ -186,6 +202,9 @@ List of common terms in React docs:
 | render       | *render*                             |
 | render props | *render props*                       |
 | root         | akar                                 |
+| route        | rute    |
+| router       | perute    |
+| routing      | perutean    |
 
 ### S
 
@@ -193,6 +212,8 @@ List of common terms in React docs:
 | ---------------------------- | ------------------------ |
 | Separation of Concerns (SOC) | *Separation of Concerns* |
 | Single Page Application      | Aplikasi *Single-Page*   |
+| server         | peladen   |
+| serverless     | *serverless* |
 | set (verb)                   | setel, menyetel          |
 | set (noun)                   | setelan                  |
 | settings                     | pengaturan, penyetelan   |
@@ -201,6 +222,9 @@ List of common terms in React docs:
 | snapshot                     | *snapshot*               |
 | snapshot testing             | *snapshot testing*       |
 | state                        | *state*                  |
+| static blog                  | blog statis              | 
+| static site generation       | *static site generation* |
+| static site generator        | *static site generator*  |
 | stateless component          | *stateless component*    |
 | stateful component           | *stateful component*     |
 | strict                       | ketat                    |
