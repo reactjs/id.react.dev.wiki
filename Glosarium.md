@@ -271,6 +271,7 @@ List of common terms in React docs:
 | English | Indonesian |
 | ------- | ---------- |
 | version | versi      |
+| verbose | bertele-tele|
 
 ### W
 
