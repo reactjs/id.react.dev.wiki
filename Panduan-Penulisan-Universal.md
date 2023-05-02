@@ -140,6 +140,7 @@ Beberapa istilah yang masuk dalam kriteria ini antara lain:
 - *Server-Side Rendering*
 - *Static Site Generator*
 - *Strict Mode*
+- dll.
 
 ### Kata Serapan di Dalam Heading
 
