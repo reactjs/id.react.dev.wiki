@@ -121,7 +121,9 @@ Cara ini dapat digunakan untuk kata-kata yang sudah sangat umum digunakan dalam 
 
 Demikian contoh penggunaannya:
 
-  peramban (*browser*)
+- peramban (*browser*)
+- pintasan (*shortcut*)
+- basis kode (*codebase*)
 
 Cara ini dapat digunakan untuk memperkenalkan kata baru yang sudah cukup umum digunakan di kalangan tertentu, tetapi ada resiko banyak pembaca yang masih belum mengenalnya. Cara ini cukup digunakan sekali di awal kemunculan di setiap halamannya. Setelah itu, untuk kemunculan-kemunculan berikutnya, kata baru tersebut dapat dituliskan dengan cara pertama di atas.
 
