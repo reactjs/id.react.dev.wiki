@@ -29,6 +29,7 @@ List of common terms in React docs:
 | bind    | *bind*     |
 | browser | peramban   |
 | build   | *build*    |
+| built-in | *built-in*, bawaan |
 | bundle  | bundel     |
 
 ### C
