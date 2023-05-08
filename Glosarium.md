@@ -243,6 +243,7 @@ List of common terms in React docs:
 | switch (verb)                | mengganti                |
 | switch (noun)                | sakelar                  |
 | synchronous | [sinkron](https://kbbi.kemdikbud.go.id/entri/sinkron) |
+| synchronize | [menyinkronkan](https://kbbi.kemdikbud.go.id/entri/menyinkronkan) |
 | syntax                       | sintaksis                |
 
 ### T
