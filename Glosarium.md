@@ -25,6 +25,7 @@ List of common terms in React docs:
 | array          | senarai          |
 | arrow function | *arrow function* |
 | assert(ion)    | (per)banding(an) |
+| asynchronous | [asinkron](https://kbbi.kemdikbud.go.id/entri/asinkron) |
 
 ### B
 
@@ -241,6 +242,7 @@ List of common terms in React docs:
 | strict mode                  | *strict mode*            |
 | switch (verb)                | mengganti                |
 | switch (noun)                | sakelar                  |
+| synchronous | [sinkron](https://kbbi.kemdikbud.go.id/entri/sinkron) |
 | syntax                       | sintaksis                |
 
 ### T
