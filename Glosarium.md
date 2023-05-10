@@ -8,7 +8,7 @@ While translating the docs, please refer to the following documents as style gui
 - [Kamus Besar Bahasa Indonesia (KBBI)](https://kbbi.kemdikbud.go.id/)
 - [RSNI3 8527:2018 - Glosarium Istilah Teknologi Informasi](https://github.com/jk8s/sig-docs-id/raw/master/resources/RSNI-glossarium.pdf)
 - [Universal Translation Style Guide](https://github.com/reactjs/id.reactjs.org/wiki/Universal-Style-Guide)
-- [Panduan Penerjemahan Bahasa Indonesia untuk reactjs.dev](https://github.com/reactjs/id.reactjs.dev/blob/master/TRANSLATION.md)
+- [Panduan Penerjemahan Bahasa Indonesia untuk id.react.dev](https://github.com/reactjs/id.reactjs.dev/blob/master/TRANSLATION.md)
 
 ## Common Terms
 
