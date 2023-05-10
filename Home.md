@@ -10,6 +10,4 @@ Progress terjemahan untuk id.react.dev dilacak di sini: <https://github.com/reac
 
 - [Panduan Penerjemahan](https://github.com/reactjs/id.react.dev/blob/main/TRANSLATION.md)
 - [Glosarium](Glosarium)
-- Panduan Penulisan (Style Guide)
-  - [Bahasa Indonesia](Panduan-Penulisan-Universal)
-  - [English](Universal-Style-Guide)
+- [Panduan Penulisan Umum (Style Guide)](Panduan-Penulisan-Umum)
