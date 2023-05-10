@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 -->
 
-Berikut adalah panduan penulisan yang berlaku bagi seluruh situs terjemahan react.dev.
+Berikut adalah panduan penulisan yang berlaku untuk id.react.dev.
 
 Silakan merujuk ke halaman [Glosarium](Glosarium) pada wiki ini. Halaman wiki tersebut berisi daftar glosarium beserta terjemahannya.
 
