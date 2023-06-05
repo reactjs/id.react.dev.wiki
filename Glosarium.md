@@ -257,6 +257,7 @@ List of common terms in React docs:
 
 | English           | Indonesian                                 |
 | ----------------- | ------------------------------------------ |
+| tag               | *tag*                                     |
 | template          | templat                                    |
 | template literals | *template literals*                        |
 | test(ing)         | tes, (meng/peng)uji(an)                    |
