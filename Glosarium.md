@@ -216,7 +216,7 @@ List of common terms in React docs:
 | rendering (verb) | me-*render* |
 | rendering (noun) | pe-*render*-an |
 | conditional rendering (noun) | pe-*render*-an secara kondisional |
-| server rendering | pe-*render*-an di server |
+| server rendering | pe-*render*-an di *server* |
 | server-side rendering | pe-*render*-an di sisi *server* |
 | client-side rendering | pe-*render*-an di sisi *client* |
 | root         | akar    |
