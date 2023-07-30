@@ -219,6 +219,8 @@ List of common terms in React docs:
 | server rendering | pe-*render*-an di *server* |
 | server-side rendering | pe-*render*-an di sisi *server* |
 | client-side rendering | pe-*render*-an di sisi *client* |
+| return(s) (verb) | mengembalikan |
+| return(s) (noun)    | kembalian |
 | root         | akar    |
 | route        | rute    |
 | router       | perute    |
